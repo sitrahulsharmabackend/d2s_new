@@ -1,0 +1,45 @@
+<div class="tab-pane fade" id="tab2" role="tabpanel">
+                        {{-- <form action="#" method="POST"> --}}
+
+                        <div class="form-group">
+                            <label for="session">Select Session</label>
+                            <select class="form-control "
+                                data-ajax-url="{{ route('fees.sessionByClass') }}" data-action="1" id="session"
+                                autofocus name="session_id">
+                                @foreach ($session_data as $row)
+                                    <option value="{{ $row->id }}" selected>{{ $row->name }}</option>
+                                @endforeach
+                            </select>
+                            <span class="error">
+                            </span>
+                        </div>
+                        <div class="table-responsive">
+
+                            <table
+                                class="table table-bordered data_ajax_class_amount text-nowrap details-table_class_amount"
+                                data-method-type="POST" data-id=""
+                                data-ajax_url="{{ route('fees.sessionByClass') }}">
+                                <thead>
+                                    <tr id="table_column">
+                                        <th data-name="DT_RowIndex" data-orderable="false" data-searchable="false">#
+                                        </th>
+                                        <th data-name="class_name">Class</th>
+                                        <th data-name="installment_no" data-orderable="false">Total Installment</th>
+                                        <th data-name="fees_type" data-orderable="false">Fees Type</th>
+                                        <th data-name="fees_type_amount" data-orderable="false">Fees Type Amount
+                                        </th>
+                                        @foreach ($installmentData as $row)
+                                            <th data-name="installment_{{ $row['id'] }}" data-orderable="false">
+                                                installment ({{ $row['name'] }})</th>
+                                        @endforeach
+                                        <th data-name="actions" data-orderable="false">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="remove_html">
+
+                                </tbody>
+                            </table>
+
+                        </div>
+
+                    </div>

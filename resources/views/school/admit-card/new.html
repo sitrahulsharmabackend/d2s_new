@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Examination Admit Card - AASHA International School</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <script>
+    function toggleDarkMode() {
+      document.documentElement.classList.toggle('dark');
+    }
+    function printAdmitCard() {
+      window.print();
+    }
+  </script>
+  <style>
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background-color: white !important;
+      }
+      .admit-card-container {
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+      }
+      .admit-card {
+        break-inside: avoid;
+        margin-bottom: 20px;
+        border: 1px solid #000 !important;
+      }
+    }
+    .material-icons {
+      font-family: 'Material Icons';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 24px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      /* -webkit-font-feature-settings: 'liga'; */
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+</head>
+<body style="margin:0; min-height:100vh; font-family:Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background-color:#f8fafc; color:#0f172a;">
+
+
+  <main class="admit-card-container" style="max-width:64rem; margin:0 auto; padding:1rem;">
+
+    <!-- ADMIT CARD 1 -->
+    <div class="admit-card" style="position:relative; background-color:#ffffff; border:2px solid #020617; margin-bottom:2rem; overflow:hidden; box-shadow:0 20px 25px -5px rgba(15,23,42,0.25);">
+      <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%) rotate(-30deg); opacity:0.05; z-index:0; pointer-events:none; white-space:nowrap; font-size:5rem; font-weight:800; color:#1e3a8a; user-select:none;">
+        AASHA INTERNATIONAL
+      </div>
+
+      <!-- Header Row -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 2 / span 2; border-right:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:4rem; height:4rem; border-radius:999px; background-color:rgba(30,58,138,0.1); display:flex; align-items:center; justify-content:center;">
+            <span class="material-icons" style="font-size:2.5rem; color:#1e3a8a;">school</span>
+          </div>
+        </div>
+        <div style="grid-column:span 8 / span 8; padding:1rem; text-align:center;">
+          <h2 style="font-size:1.5rem; font-weight:800; letter-spacing:-0.02em; color:#1e3a8a; margin:0;">AASHA INTERNATIONAL SCHOOL</h2>
+          <p style="font-size:0.75rem; font-weight:500; text-transform:uppercase; margin-top:0.25rem; margin-bottom:0;">Address: 76/8 Shipra Path Mansarowar (Jaipur) RAJ. 302020</p>
+          <p style="font-size:0.75rem; margin-top:0.125rem; margin-bottom:0;">Website: www.aashainternational.edu</p>
+        </div>
+        <div style="grid-column:span 2 / span 2; border-left:2px solid #020617; padding:0.5rem; font-size:0.625rem; display:flex; flex-direction:column; justify-content:center; line-height:1.1;">
+          <div style="margin-bottom:0.25rem;"><strong>Exam Roll No:</strong> 7</div>
+          <div style="margin-bottom:0.25rem;"><strong>Class:</strong> 2nd</div>
+          <div><strong>Section:</strong> A</div>
+        </div>
+      </div>
+
+      <!-- Student Info -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 9 / span 9; padding:1rem;">
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Name</span>
+            <span style="grid-column:span 2 / span 2;">: AAFIYA BANO</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Father Name</span>
+            <span style="grid-column:span 2 / span 2;">: NAFISH KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Mother Name</span>
+            <span style="grid-column:span 2 / span 2;">: RUKHSAR BANO</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem;">
+            <span style="font-weight:700; text-transform:uppercase;">SR No.</span>
+            <span style="grid-column:span 2 / span 2;">: 2022007</span>
+          </div>
+        </div>
+        <div style="grid-column:span 3 / span 3; border-left:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:6rem; height:7rem; border:1px solid #94a3b8; background-color:#f8fafc; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD15jgvohKwMyMceCtC5FYHLMG7sdBrdmWi6AQ5vVR6Rn8uIyghI1TIpK04RCNCFN0UsFuTEmDWFAMsdZxNf3qgLpdA1Xc1-t0oTKq_lXiv65-w9o0ayOd8vYFVRn1qhgsxvyN-PS8Lvazp1jR7LDB1y6fmADfmKfdreYM4LBEPqjLaduSrZYsQf4K5QwtINcZ5tDFYB-pLxgq5MpXckyQmReSUNVmZ-aCD2jLE_MtnyCXQnmgeHeYrSgREtkfyxaHkv_LcWGqHZzn4"
+                 alt="Student Portrait"
+                 style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Note -->
+      <div style="background-color:#e5e7eb; padding:0.5rem; font-size:0.625rem; border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <p style="margin:0;">
+          <strong>Note:</strong>
+          *Please deposit your dues before half yearly exam.
+          *All necessary items which relate to exam is compulsory to bring.
+          *Permission letter is compulsory for exam.
+        </p>
+      </div>
+
+      <!-- Exam Programme -->
+      <div style="position:relative; z-index:10;">
+        <div style="background-color:#e5e7eb; text-align:center; padding:0.25rem 0; font-weight:700; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; border-bottom:2px solid #020617;">
+          Examination Programme for First Test
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr));">
+          <!-- Left table -->
+          <div style="border-right:1px solid #020617;">
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">HINDI</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">15-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">ENGLISH</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">17-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; font-weight:600;">MATHS</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">20-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">G.K.</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">25-09-2025</td>
+                  <td style="padding:0.25rem;">8am-11am</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Right table -->
+          <div>
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="padding:0.25rem;">&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signatures -->
+      <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); padding:2rem; gap:3rem; border-top:2px solid #020617; position:relative; z-index:10;">
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center;">
+            <span class="material-icons" style="opacity:0.2;">border_color</span>
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Signature of Student
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO7j45oGpRDfX28GojPlAtgzxD-K0SDkjkP4hKTPJWgZJWoTFYsvZJW_kLps5McN2K75DrDt4-B0tRH_2ON3HOrVP4K2OVE3Sy14KlELSpdGNQPEPcHPHN8Rk10oWf75x-nnXKC7zOjJHlrBPqooK3HJCmq_I2gd-z17XOSyk98j33WCfyGz_qD2SHbeK2DhRxSQeVb34NQSJ7DDbF1dmcgTcCYpBxKxomJV4mbUXPlAaVKH-KJbXRFPW2XLkhEVbZoL4WCJ8_XAWp"
+                 alt="Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Controller of Examination
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFozRXrXLnPLfJJAUov1Z0iCqinSBzi1YgBfiT3-A3jisYYnoDwdm2LYqUAHV7XRGk2zgldxyAC94a8UB2zyoMNUp0719WE3fIN_xRnCjUXXpmUFQ3wk3Nlm_avV4kuQg_6P7y7-LE0jerk9EIhVWsANA7DH3fXSwYEZ_hVBPvUMgsnFKE-wqMXupCezz7KlGqGLjs-_hB61rlGolg8VGShYCxAbKwReyERgr83TSWs5nTZpo8EgHV7cYvHGc-iao-031_y3pZGNrD"
+                 alt="Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Principal Signature
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADMIT CARD 2 (same structure, different data) -->
+    <div class="admit-card" style="position:relative; background-color:#ffffff; border:2px solid #020617; margin-bottom:2rem; overflow:hidden; box-shadow:0 20px 25px -5px rgba(15,23,42,0.25);">
+      <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%) rotate(-30deg); opacity:0.05; z-index:0; pointer-events:none; white-space:nowrap; font-size:5rem; font-weight:800; color:#1e3a8a; user-select:none;">
+        AASHA INTERNATIONAL
+      </div>
+
+      <!-- Header Row -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 2 / span 2; border-right:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:4rem; height:4rem; border-radius:999px; background-color:rgba(30,58,138,0.1); display:flex; align-items:center; justify-content:center;">
+            <span class="material-icons" style="font-size:2.5rem; color:#1e3a8a;">school</span>
+          </div>
+        </div>
+        <div style="grid-column:span 8 / span 8; padding:1rem; text-align:center;">
+          <h2 style="font-size:1.5rem; font-weight:800; letter-spacing:-0.02em; color:#1e3a8a; margin:0;">AASHA INTERNATIONAL SCHOOL</h2>
+          <p style="font-size:0.75rem; font-weight:500; text-transform:uppercase; margin-top:0.25rem; margin-bottom:0;">Address: 76/8 Shipra Path Mansarowar (Jaipur) RAJ. 302020</p>
+          <p style="font-size:0.75rem; margin-top:0.125rem; margin-bottom:0;">Website: www.aashainternational.edu</p>
+        </div>
+        <div style="grid-column:span 2 / span 2; border-left:2px solid #020617; padding:0.5rem; font-size:0.625rem; display:flex; flex-direction:column; justify-content:center; line-height:1.1;">
+          <div style="margin-bottom:0.25rem;"><strong>Exam Roll No:</strong> 17</div>
+          <div style="margin-bottom:0.25rem;"><strong>Class:</strong> 2nd</div>
+          <div><strong>Section:</strong> B</div>
+        </div>
+      </div>
+
+      <!-- Student Info -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 9 / span 9; padding:1rem;">
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Name</span>
+            <span style="grid-column:span 2 / span 2;">: AALISH KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Father Name</span>
+            <span style="grid-column:span 2 / span 2;">: AARIF KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Mother Name</span>
+            <span style="grid-column:span 2 / span 2;">: RAJIYANA BANO</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem;">
+            <span style="font-weight:700; text-transform:uppercase;">SR No.</span>
+            <span style="grid-column:span 2 / span 2;">: 3487</span>
+          </div>
+        </div>
+        <div style="grid-column:span 3 / span 3; border-left:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:6rem; height:7rem; border:1px solid #94a3b8; background-color:#f8fafc; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRcYNLban1HJtl5Srf3QDGA0ma3-faIUfl9Pu58QIspA2Gbteku8U64ZmKMa6ozRYJ5xND7hTfJUo7BnbBioCA_nxs7RE1XHOHHunDt1pF0jqIVxMUZSLILx4KHJtNyAZT02hvADFmGJk10zGGPXuluVjs-cbvlikVUv87l_XyrBm4kgjPITied1D-Kb2O3sQWbmjGgGVbBWQUHZe_fUcT5MVv6v8kPxq-NwWyY4fgjQmcK-t3x126rUCiSUlhr5k1TvnzsAfjT_W7"
+                 alt="Student Portrait"
+                 style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Note -->
+      <div style="background-color:#e5e7eb; padding:0.5rem; font-size:0.625rem; border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <p style="margin:0;">
+          <strong>Note:</strong>
+          *Please deposit your dues before half yearly exam.
+          *All necessary items which relate to exam is compulsory to bring.
+          *Permission letter is compulsory for exam.
+        </p>
+      </div>
+
+      <!-- Exam Programme -->
+      <div style="position:relative; z-index:10;">
+        <div style="background-color:#e5e7eb; text-align:center; padding:0.25rem 0; font-weight:700; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; border-bottom:2px solid #020617;">
+          Examination Programme for First Test
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr));">
+          <!-- Left table -->
+          <div style="border-right:1px solid #020617;">
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">HINDI</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">15-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">ENGLISH</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">17-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; font-weight:600;">MATHS</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">20-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">G.K.</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">25-09-2025</td>
+                  <td style="padding:0.25rem;">8am-11am</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Right table -->
+          <div>
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="padding:0.25rem;">&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signatures -->
+      <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); padding:2rem; gap:3rem; border-top:2px solid #020617; position:relative; z-index:10;">
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center;">
+            <span class="material-icons" style="opacity:0.2;">border_color</span>
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Signature of Student
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlgClOpSs7hoCxZLQS2l-sbCRJU4DGT64vkgWB6id5qxGjWnNa__OdEkrOrRbI5PFje4GE--EmmIXnDBfUXTHjQGS4W8W81RRW8OoOPyf8fcuNg_NQIFhIYWOOvw7bvVG-U21-pxcc989r8w8UHAOR5Fsj5JSXE3vLWUZF2MQU40H7uu7cxpu3zxxHN3hUCkTOz_R9yQc22c7TayRbZiEMZzURVlJQFnJLCXQ9BvFaSCRMMnEl4SY-b0442IhK0e8AGUsaS9uJoUQ8"
+                 alt="Controller Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Controller of Examination
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTz6GXqIkweZ4ycIVvXlKgM1g_AVqWv__9A2vmyhw4OSZ0WoTrK7qYy26yLsPpdc-SED52a9c6ruvg9nOwtmD2H1S7SH0ryFCkSiUhSoEzdE6WaYapXmFpzkoF_pn-fkJxEaBmxf8fKbe3W_RMM7I7BBQ-1E6fpaAmuloM74PrLpHOHdC4hNP4wM3-q8vDI4TqnALajQlYm9CGvnyxQ5i3oWMEP6rcaukOZmjbkUTUMdEZ5IR9p11-dKYvRXRNmFpvp8HWFcilecM6"
+                 alt="Principal Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Principal Signature
+          </div>
+        </div>
+      </div>
+    </div>
+     <div class="admit-card" style="position:relative; background-color:#ffffff; border:2px solid #020617; margin-bottom:2rem; overflow:hidden; box-shadow:0 20px 25px -5px rgba(15,23,42,0.25);">
+      <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%) rotate(-30deg); opacity:0.05; z-index:0; pointer-events:none; white-space:nowrap; font-size:5rem; font-weight:800; color:#1e3a8a; user-select:none;">
+        AASHA INTERNATIONAL
+      </div>
+
+      <!-- Header Row -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 2 / span 2; border-right:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:4rem; height:4rem; border-radius:999px; background-color:rgba(30,58,138,0.1); display:flex; align-items:center; justify-content:center;">
+            <span class="material-icons" style="font-size:2.5rem; color:#1e3a8a;">school</span>
+          </div>
+        </div>
+        <div style="grid-column:span 8 / span 8; padding:1rem; text-align:center;">
+          <h2 style="font-size:1.5rem; font-weight:800; letter-spacing:-0.02em; color:#1e3a8a; margin:0;">AASHA INTERNATIONAL SCHOOL</h2>
+          <p style="font-size:0.75rem; font-weight:500; text-transform:uppercase; margin-top:0.25rem; margin-bottom:0;">Address: 76/8 Shipra Path Mansarowar (Jaipur) RAJ. 302020</p>
+          <p style="font-size:0.75rem; margin-top:0.125rem; margin-bottom:0;">Website: www.aashainternational.edu</p>
+        </div>
+        <div style="grid-column:span 2 / span 2; border-left:2px solid #020617; padding:0.5rem; font-size:0.625rem; display:flex; flex-direction:column; justify-content:center; line-height:1.1;">
+          <div style="margin-bottom:0.25rem;"><strong>Exam Roll No:</strong> 17</div>
+          <div style="margin-bottom:0.25rem;"><strong>Class:</strong> 2nd</div>
+          <div><strong>Section:</strong> B</div>
+        </div>
+      </div>
+
+      <!-- Student Info -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 9 / span 9; padding:1rem;">
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Name</span>
+            <span style="grid-column:span 2 / span 2;">: AALISH KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Father Name</span>
+            <span style="grid-column:span 2 / span 2;">: AARIF KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Mother Name</span>
+            <span style="grid-column:span 2 / span 2;">: RAJIYANA BANO</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem;">
+            <span style="font-weight:700; text-transform:uppercase;">SR No.</span>
+            <span style="grid-column:span 2 / span 2;">: 3487</span>
+          </div>
+        </div>
+        <div style="grid-column:span 3 / span 3; border-left:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:6rem; height:7rem; border:1px solid #94a3b8; background-color:#f8fafc; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRcYNLban1HJtl5Srf3QDGA0ma3-faIUfl9Pu58QIspA2Gbteku8U64ZmKMa6ozRYJ5xND7hTfJUo7BnbBioCA_nxs7RE1XHOHHunDt1pF0jqIVxMUZSLILx4KHJtNyAZT02hvADFmGJk10zGGPXuluVjs-cbvlikVUv87l_XyrBm4kgjPITied1D-Kb2O3sQWbmjGgGVbBWQUHZe_fUcT5MVv6v8kPxq-NwWyY4fgjQmcK-t3x126rUCiSUlhr5k1TvnzsAfjT_W7"
+                 alt="Student Portrait"
+                 style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Note -->
+      <div style="background-color:#e5e7eb; padding:0.5rem; font-size:0.625rem; border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <p style="margin:0;">
+          <strong>Note:</strong>
+          *Please deposit your dues before half yearly exam.
+          *All necessary items which relate to exam is compulsory to bring.
+          *Permission letter is compulsory for exam.
+        </p>
+      </div>
+
+      <!-- Exam Programme -->
+      <div style="position:relative; z-index:10;">
+        <div style="background-color:#e5e7eb; text-align:center; padding:0.25rem 0; font-weight:700; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; border-bottom:2px solid #020617;">
+          Examination Programme for First Test
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr));">
+          <!-- Left table -->
+          <div style="border-right:1px solid #020617;">
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">HINDI</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">15-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">ENGLISH</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">17-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; font-weight:600;">MATHS</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">20-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">G.K.</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">25-09-2025</td>
+                  <td style="padding:0.25rem;">8am-11am</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Right table -->
+          <div>
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="padding:0.25rem;">&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signatures -->
+      <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); padding:2rem; gap:3rem; border-top:2px solid #020617; position:relative; z-index:10;">
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center;">
+            <span class="material-icons" style="opacity:0.2;">border_color</span>
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Signature of Student
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlgClOpSs7hoCxZLQS2l-sbCRJU4DGT64vkgWB6id5qxGjWnNa__OdEkrOrRbI5PFje4GE--EmmIXnDBfUXTHjQGS4W8W81RRW8OoOPyf8fcuNg_NQIFhIYWOOvw7bvVG-U21-pxcc989r8w8UHAOR5Fsj5JSXE3vLWUZF2MQU40H7uu7cxpu3zxxHN3hUCkTOz_R9yQc22c7TayRbZiEMZzURVlJQFnJLCXQ9BvFaSCRMMnEl4SY-b0442IhK0e8AGUsaS9uJoUQ8"
+                 alt="Controller Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Controller of Examination
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTz6GXqIkweZ4ycIVvXlKgM1g_AVqWv__9A2vmyhw4OSZ0WoTrK7qYy26yLsPpdc-SED52a9c6ruvg9nOwtmD2H1S7SH0ryFCkSiUhSoEzdE6WaYapXmFpzkoF_pn-fkJxEaBmxf8fKbe3W_RMM7I7BBQ-1E6fpaAmuloM74PrLpHOHdC4hNP4wM3-q8vDI4TqnALajQlYm9CGvnyxQ5i3oWMEP6rcaukOZmjbkUTUMdEZ5IR9p11-dKYvRXRNmFpvp8HWFcilecM6"
+                 alt="Principal Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Principal Signature
+          </div>
+        </div>
+      </div>
+    </div>
+     <div class="admit-card" style="position:relative; background-color:#ffffff; border:2px solid #020617; margin-bottom:2rem; overflow:hidden; box-shadow:0 20px 25px -5px rgba(15,23,42,0.25);">
+      <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%) rotate(-30deg); opacity:0.05; z-index:0; pointer-events:none; white-space:nowrap; font-size:5rem; font-weight:800; color:#1e3a8a; user-select:none;">
+        AASHA INTERNATIONAL
+      </div>
+
+      <!-- Header Row -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 2 / span 2; border-right:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:4rem; height:4rem; border-radius:999px; background-color:rgba(30,58,138,0.1); display:flex; align-items:center; justify-content:center;">
+            <span class="material-icons" style="font-size:2.5rem; color:#1e3a8a;">school</span>
+          </div>
+        </div>
+        <div style="grid-column:span 8 / span 8; padding:1rem; text-align:center;">
+          <h2 style="font-size:1.5rem; font-weight:800; letter-spacing:-0.02em; color:#1e3a8a; margin:0;">AASHA INTERNATIONAL SCHOOL</h2>
+          <p style="font-size:0.75rem; font-weight:500; text-transform:uppercase; margin-top:0.25rem; margin-bottom:0;">Address: 76/8 Shipra Path Mansarowar (Jaipur) RAJ. 302020</p>
+          <p style="font-size:0.75rem; margin-top:0.125rem; margin-bottom:0;">Website: www.aashainternational.edu</p>
+        </div>
+        <div style="grid-column:span 2 / span 2; border-left:2px solid #020617; padding:0.5rem; font-size:0.625rem; display:flex; flex-direction:column; justify-content:center; line-height:1.1;">
+          <div style="margin-bottom:0.25rem;"><strong>Exam Roll No:</strong> 17</div>
+          <div style="margin-bottom:0.25rem;"><strong>Class:</strong> 2nd</div>
+          <div><strong>Section:</strong> B</div>
+        </div>
+      </div>
+
+      <!-- Student Info -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 9 / span 9; padding:1rem;">
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Name</span>
+            <span style="grid-column:span 2 / span 2;">: AALISH KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Father Name</span>
+            <span style="grid-column:span 2 / span 2;">: AARIF KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Mother Name</span>
+            <span style="grid-column:span 2 / span 2;">: RAJIYANA BANO</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem;">
+            <span style="font-weight:700; text-transform:uppercase;">SR No.</span>
+            <span style="grid-column:span 2 / span 2;">: 3487</span>
+          </div>
+        </div>
+        <div style="grid-column:span 3 / span 3; border-left:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:6rem; height:7rem; border:1px solid #94a3b8; background-color:#f8fafc; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRcYNLban1HJtl5Srf3QDGA0ma3-faIUfl9Pu58QIspA2Gbteku8U64ZmKMa6ozRYJ5xND7hTfJUo7BnbBioCA_nxs7RE1XHOHHunDt1pF0jqIVxMUZSLILx4KHJtNyAZT02hvADFmGJk10zGGPXuluVjs-cbvlikVUv87l_XyrBm4kgjPITied1D-Kb2O3sQWbmjGgGVbBWQUHZe_fUcT5MVv6v8kPxq-NwWyY4fgjQmcK-t3x126rUCiSUlhr5k1TvnzsAfjT_W7"
+                 alt="Student Portrait"
+                 style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Note -->
+      <div style="background-color:#e5e7eb; padding:0.5rem; font-size:0.625rem; border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <p style="margin:0;">
+          <strong>Note:</strong>
+          *Please deposit your dues before half yearly exam.
+          *All necessary items which relate to exam is compulsory to bring.
+          *Permission letter is compulsory for exam.
+        </p>
+      </div>
+
+      <!-- Exam Programme -->
+      <div style="position:relative; z-index:10;">
+        <div style="background-color:#e5e7eb; text-align:center; padding:0.25rem 0; font-weight:700; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; border-bottom:2px solid #020617;">
+          Examination Programme for First Test
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr));">
+          <!-- Left table -->
+          <div style="border-right:1px solid #020617;">
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">HINDI</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">15-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">ENGLISH</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">17-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; font-weight:600;">MATHS</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">20-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">G.K.</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">25-09-2025</td>
+                  <td style="padding:0.25rem;">8am-11am</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Right table -->
+          <div>
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="padding:0.25rem;">&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signatures -->
+      <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); padding:2rem; gap:3rem; border-top:2px solid #020617; position:relative; z-index:10;">
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center;">
+            <span class="material-icons" style="opacity:0.2;">border_color</span>
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Signature of Student
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlgClOpSs7hoCxZLQS2l-sbCRJU4DGT64vkgWB6id5qxGjWnNa__OdEkrOrRbI5PFje4GE--EmmIXnDBfUXTHjQGS4W8W81RRW8OoOPyf8fcuNg_NQIFhIYWOOvw7bvVG-U21-pxcc989r8w8UHAOR5Fsj5JSXE3vLWUZF2MQU40H7uu7cxpu3zxxHN3hUCkTOz_R9yQc22c7TayRbZiEMZzURVlJQFnJLCXQ9BvFaSCRMMnEl4SY-b0442IhK0e8AGUsaS9uJoUQ8"
+                 alt="Controller Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Controller of Examination
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTz6GXqIkweZ4ycIVvXlKgM1g_AVqWv__9A2vmyhw4OSZ0WoTrK7qYy26yLsPpdc-SED52a9c6ruvg9nOwtmD2H1S7SH0ryFCkSiUhSoEzdE6WaYapXmFpzkoF_pn-fkJxEaBmxf8fKbe3W_RMM7I7BBQ-1E6fpaAmuloM74PrLpHOHdC4hNP4wM3-q8vDI4TqnALajQlYm9CGvnyxQ5i3oWMEP6rcaukOZmjbkUTUMdEZ5IR9p11-dKYvRXRNmFpvp8HWFcilecM6"
+                 alt="Principal Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Principal Signature
+          </div>
+        </div>
+      </div>
+    </div>
+     <div class="admit-card" style="position:relative; background-color:#ffffff; border:2px solid #020617; margin-bottom:2rem; overflow:hidden; box-shadow:0 20px 25px -5px rgba(15,23,42,0.25);">
+      <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%) rotate(-30deg); opacity:0.05; z-index:0; pointer-events:none; white-space:nowrap; font-size:5rem; font-weight:800; color:#1e3a8a; user-select:none;">
+        AASHA INTERNATIONAL
+      </div>
+
+      <!-- Header Row -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 2 / span 2; border-right:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:4rem; height:4rem; border-radius:999px; background-color:rgba(30,58,138,0.1); display:flex; align-items:center; justify-content:center;">
+            <span class="material-icons" style="font-size:2.5rem; color:#1e3a8a;">school</span>
+          </div>
+        </div>
+        <div style="grid-column:span 8 / span 8; padding:1rem; text-align:center;">
+          <h2 style="font-size:1.5rem; font-weight:800; letter-spacing:-0.02em; color:#1e3a8a; margin:0;">AASHA INTERNATIONAL SCHOOL</h2>
+          <p style="font-size:0.75rem; font-weight:500; text-transform:uppercase; margin-top:0.25rem; margin-bottom:0;">Address: 76/8 Shipra Path Mansarowar (Jaipur) RAJ. 302020</p>
+          <p style="font-size:0.75rem; margin-top:0.125rem; margin-bottom:0;">Website: www.aashainternational.edu</p>
+        </div>
+        <div style="grid-column:span 2 / span 2; border-left:2px solid #020617; padding:0.5rem; font-size:0.625rem; display:flex; flex-direction:column; justify-content:center; line-height:1.1;">
+          <div style="margin-bottom:0.25rem;"><strong>Exam Roll No:</strong> 17</div>
+          <div style="margin-bottom:0.25rem;"><strong>Class:</strong> 2nd</div>
+          <div><strong>Section:</strong> B</div>
+        </div>
+      </div>
+
+      <!-- Student Info -->
+      <div style="display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <div style="grid-column:span 9 / span 9; padding:1rem;">
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Name</span>
+            <span style="grid-column:span 2 / span 2;">: AALISH KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Father Name</span>
+            <span style="grid-column:span 2 / span 2;">: AARIF KHAN</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem; margin-bottom:0.25rem;">
+            <span style="font-weight:700; text-transform:uppercase;">Mother Name</span>
+            <span style="grid-column:span 2 / span 2;">: RAJIYANA BANO</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); font-size:0.75rem;">
+            <span style="font-weight:700; text-transform:uppercase;">SR No.</span>
+            <span style="grid-column:span 2 / span 2;">: 3487</span>
+          </div>
+        </div>
+        <div style="grid-column:span 3 / span 3; border-left:2px solid #020617; padding:0.5rem; display:flex; align-items:center; justify-content:center;">
+          <div style="width:6rem; height:7rem; border:1px solid #94a3b8; background-color:#f8fafc; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRcYNLban1HJtl5Srf3QDGA0ma3-faIUfl9Pu58QIspA2Gbteku8U64ZmKMa6ozRYJ5xND7hTfJUo7BnbBioCA_nxs7RE1XHOHHunDt1pF0jqIVxMUZSLILx4KHJtNyAZT02hvADFmGJk10zGGPXuluVjs-cbvlikVUv87l_XyrBm4kgjPITied1D-Kb2O3sQWbmjGgGVbBWQUHZe_fUcT5MVv6v8kPxq-NwWyY4fgjQmcK-t3x126rUCiSUlhr5k1TvnzsAfjT_W7"
+                 alt="Student Portrait"
+                 style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Note -->
+      <div style="background-color:#e5e7eb; padding:0.5rem; font-size:0.625rem; border-bottom:2px solid #020617; position:relative; z-index:10;">
+        <p style="margin:0;">
+          <strong>Note:</strong>
+          *Please deposit your dues before half yearly exam.
+          *All necessary items which relate to exam is compulsory to bring.
+          *Permission letter is compulsory for exam.
+        </p>
+      </div>
+
+      <!-- Exam Programme -->
+      <div style="position:relative; z-index:10;">
+        <div style="background-color:#e5e7eb; text-align:center; padding:0.25rem 0; font-weight:700; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; border-bottom:2px solid #020617;">
+          Examination Programme for First Test
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr));">
+          <!-- Left table -->
+          <div style="border-right:1px solid #020617;">
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">HINDI</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">15-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">ENGLISH</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">17-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; font-weight:600;">MATHS</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">20-09-2025</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">8am-11am</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">G.K.</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">25-09-2025</td>
+                  <td style="padding:0.25rem;">8am-11am</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- Right table -->
+          <div>
+            <table style="width:100%; border-collapse:collapse; font-size:0.6875rem;">
+              <thead>
+                <tr style="background-color:#f8fafc;">
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Subject</th>
+                  <th style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem; text-align:left;">Date</th>
+                  <th style="border-bottom:1px solid #020617; padding:0.25rem; text-align:left;">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-bottom:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="border-right:1px solid #020617; padding:0.25rem;">&nbsp;</td>
+                  <td style="padding:0.25rem;">&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signatures -->
+      <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); padding:2rem; gap:3rem; border-top:2px solid #020617; position:relative; z-index:10;">
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center;">
+            <span class="material-icons" style="opacity:0.2;">border_color</span>
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Signature of Student
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlgClOpSs7hoCxZLQS2l-sbCRJU4DGT64vkgWB6id5qxGjWnNa__OdEkrOrRbI5PFje4GE--EmmIXnDBfUXTHjQGS4W8W81RRW8OoOPyf8fcuNg_NQIFhIYWOOvw7bvVG-U21-pxcc989r8w8UHAOR5Fsj5JSXE3vLWUZF2MQU40H7uu7cxpu3zxxHN3hUCkTOz_R9yQc22c7TayRbZiEMZzURVlJQFnJLCXQ9BvFaSCRMMnEl4SY-b0442IhK0e8AGUsaS9uJoUQ8"
+                 alt="Controller Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Controller of Examination
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="height:3rem; display:flex; align-items:flex-end; justify-content:center; font-style:italic; color:#1e3a8a;">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTz6GXqIkweZ4ycIVvXlKgM1g_AVqWv__9A2vmyhw4OSZ0WoTrK7qYy26yLsPpdc-SED52a9c6ruvg9nOwtmD2H1S7SH0ryFCkSiUhSoEzdE6WaYapXmFpzkoF_pn-fkJxEaBmxf8fKbe3W_RMM7I7BBQ-1E6fpaAmuloM74PrLpHOHdC4hNP4wM3-q8vDI4TqnALajQlYm9CGvnyxQ5i3oWMEP6rcaukOZmjbkUTUMdEZ5IR9p11-dKYvRXRNmFpvp8HWFcilecM6"
+                 alt="Principal Signature"
+                 style="height:2.5rem; opacity:0.8;" />
+          </div>
+          <div style="border-top:1px solid #94a3b8; margin-top:0.5rem; padding-top:0.25rem; font-size:0.625rem; font-weight:700; text-transform:uppercase;">
+            Principal Signature
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+
+</body>
+</html>

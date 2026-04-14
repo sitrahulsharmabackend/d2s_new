@@ -1,0 +1,29 @@
+<div class="ui-modal-box">
+    <div class="modal-box">
+
+        <div class="modal right-slide-modal fade" data-backdrop="static" data-keyboard="false" id="right-slide-modal"
+            tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog modal-lg" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTitle">Teacher</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="footer-btn bg-dark-low" data-dismiss="modal">Close</button>
+                        <button type="button" class="footer-btn bg-linkedin" id="formSubmit">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- ================================================================== -->

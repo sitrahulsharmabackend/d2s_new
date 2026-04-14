@@ -1,0 +1,3259 @@
+{
+  "project_info": {
+    "project_number": "188841602013",
+    "firebase_url": "https://direct2s-f501d.firebaseio.com",
+    "project_id": "direct2s-f501d",
+    "storage_bucket": "direct2s-f501d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d55c803890685772",
+        "android_client_info": {
+          "package_name": "com.Apel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:ef165e16966c4524",
+        "android_client_info": {
+          "package_name": "com.EmpriseAcademy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:7e93bd96445528d9",
+        "android_client_info": {
+          "package_name": "com.KCI"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:25e0cb13c0fd8012",
+        "android_client_info": {
+          "package_name": "com.KidsParadise"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:fc9c8bb2f0cd1607c32434",
+        "android_client_info": {
+          "package_name": "com.Kuhu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:a3e7b95970a00460c32434",
+        "android_client_info": {
+          "package_name": "com.aacharyakulam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:6fe616a6fb943d1c",
+        "android_client_info": {
+          "package_name": "com.aanacademy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:2b7d05b7dae3f721",
+        "android_client_info": {
+          "package_name": "com.angelschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:a10946613877bf52c32434",
+        "android_client_info": {
+          "package_name": "com.ankitschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:47dace6ca7e05983",
+        "android_client_info": {
+          "package_name": "com.bachpan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:19a8629dc48a07f9c32434",
+        "android_client_info": {
+          "package_name": "com.bagrucollege"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:06d2a8947e4f9745",
+        "android_client_info": {
+          "package_name": "com.balbhartischool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:efab476c2afbf6a4c32434",
+        "android_client_info": {
+          "package_name": "com.bohraschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:23fd8185a383df25c32434",
+        "android_client_info": {
+          "package_name": "com.brightstar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:828e230c9f232a30c32434",
+        "android_client_info": {
+          "package_name": "com.brightstarhindaun"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:75d96ef18a0f1120",
+        "android_client_info": {
+          "package_name": "com.bvnschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:85c7ed653f152456",
+        "android_client_info": {
+          "package_name": "com.classesdausa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:f766f287d1e46420c32434",
+        "android_client_info": {
+          "package_name": "com.creativekidsworldschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:66e326089bccdb0dc32434",
+        "android_client_info": {
+          "package_name": "com.d2s.d2s_driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:e210914e7af43b37",
+        "android_client_info": {
+          "package_name": "com.d2siosapp.notifications"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:87eda2e2e8d301a7c32434",
+        "android_client_info": {
+          "package_name": "com.daffodils"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d64e5a2749eada08",
+        "android_client_info": {
+          "package_name": "com.ddschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:bd35fe35cddada9cc32434",
+        "android_client_info": {
+          "package_name": "com.diamondschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:8b608c50a03f179a",
+        "android_client_info": {
+          "package_name": "com.direct2school"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-ftl9pjpnf9n1lh54bklgsuu5g0hssi7m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.direct2school",
+            "certificate_hash": "4ec0051072a3756154924617236e599c1085b329"
+          }
+        },
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:a7c2dab6d47fc94bc32434",
+        "android_client_info": {
+          "package_name": "com.direct2schoolapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:08a298ff919591fac32434",
+        "android_client_info": {
+          "package_name": "com.direct2schoolnew"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:a9418a179b0d9530",
+        "android_client_info": {
+          "package_name": "com.divineschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:aa6b0a09b6dd9479c32434",
+        "android_client_info": {
+          "package_name": "com.dnschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:83b3bd29d6290b48c32434",
+        "android_client_info": {
+          "package_name": "com.dpsdundlod"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:ba9b8ee1a1b596a2c32434",
+        "android_client_info": {
+          "package_name": "com.dpstonk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:e974acfaea5caaedc32434",
+        "android_client_info": {
+          "package_name": "com.dundlodgirls"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:e593b01f454ad2b1",
+        "android_client_info": {
+          "package_name": "com.euroschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:3a9c5097cc226c27c32434",
+        "android_client_info": {
+          "package_name": "com.exploreschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:ad43da1f18036ec6c32434",
+        "android_client_info": {
+          "package_name": "com.globalschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:dfc9e1c2b6a975c9c32434",
+        "android_client_info": {
+          "package_name": "com.gramodaya"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:0f843e2f30e7940ec32434",
+        "android_client_info": {
+          "package_name": "com.gurukulardarshschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:03886c1be8f95e32c32434",
+        "android_client_info": {
+          "package_name": "com.guruschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:add4b4f359d6ef2ac32434",
+        "android_client_info": {
+          "package_name": "com.gvmschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:b6faba1056b41baac32434",
+        "android_client_info": {
+          "package_name": "com.gyanodayschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:10be3af2c0105259",
+        "android_client_info": {
+          "package_name": "com.holyangelschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:6253bf5c8eacd78dc32434",
+        "android_client_info": {
+          "package_name": "com.impulseschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:3ac8daaa1a97d24c",
+        "android_client_info": {
+          "package_name": "com.jbpoorvanchal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d457269efa299c90",
+        "android_client_info": {
+          "package_name": "com.jupiterschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d985decd8891e8ccc32434",
+        "android_client_info": {
+          "package_name": "com.kciinstitute"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:28bb8ef6aeaa524cc32434",
+        "android_client_info": {
+          "package_name": "com.kiranbalbhartischool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:fd51920e084c4b43c32434",
+        "android_client_info": {
+          "package_name": "com.kkschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:0c4c9a4d64901831",
+        "android_client_info": {
+          "package_name": "com.littleflower"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:b35bbe36a68172a7",
+        "android_client_info": {
+          "package_name": "com.littleflowerenglish"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:ba699db816c4aed8c32434",
+        "android_client_info": {
+          "package_name": "com.lordkrishnaschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:70bcd9e3e4e2a640",
+        "android_client_info": {
+          "package_name": "com.lucentschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:c35ce36b59f8d3e6c32434",
+        "android_client_info": {
+          "package_name": "com.maharanapratapschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d1d65fe6b2d38cafc32434",
+        "android_client_info": {
+          "package_name": "com.mayurschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:14ec34178331b72dc32434",
+        "android_client_info": {
+          "package_name": "com.mbcollegetonk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:411d93cd68f77e18c32434",
+        "android_client_info": {
+          "package_name": "com.mldschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:e300bb3dbbcccd8cc32434",
+        "android_client_info": {
+          "package_name": "com.mldschoolkekri"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d1e56436b8a63083",
+        "android_client_info": {
+          "package_name": "com.montesorrischool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:36f53a876d5ec15ac32434",
+        "android_client_info": {
+          "package_name": "com.naveenschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:96584d3edd227d6fc32434",
+        "android_client_info": {
+          "package_name": "com.navjeevancollege"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d264f3eb554638d8c32434",
+        "android_client_info": {
+          "package_name": "com.newkalindischool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:92db6be674997d5f",
+        "android_client_info": {
+          "package_name": "com.newriseschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d10d0da4e71ba465c32434",
+        "android_client_info": {
+          "package_name": "com.noblerajsamand"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:80f53b7162e07ce0c32434",
+        "android_client_info": {
+          "package_name": "com.nobleschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:52514963254ddb69c32434",
+        "android_client_info": {
+          "package_name": "com.oxfordschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:31a7f2a3b6cc1c57c32434",
+        "android_client_info": {
+          "package_name": "com.pearlvidhya"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d3f855b74e731da0",
+        "android_client_info": {
+          "package_name": "com.pinkpearl"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:c8ebf3e5867a6b35",
+        "android_client_info": {
+          "package_name": "com.pragyaacademy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:bfaf7ab01bd0e499c32434",
+        "android_client_info": {
+          "package_name": "com.rajaschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:df95e8eab3254e56",
+        "android_client_info": {
+          "package_name": "com.rajinternational"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:93a3dc64a8093699",
+        "android_client_info": {
+          "package_name": "com.rishipublicschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:ba77c2e39f5bddffc32434",
+        "android_client_info": {
+          "package_name": "com.royalschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:463fe71034216257c32434",
+        "android_client_info": {
+          "package_name": "com.ruchischool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:d47a5ddf87519c39c32434",
+        "android_client_info": {
+          "package_name": "com.saintjohnschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:f2743e8906821f3dc32434",
+        "android_client_info": {
+          "package_name": "com.saischool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:3f1c917d9f96964e",
+        "android_client_info": {
+          "package_name": "com.sanskarschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:a2b9f38a96b6154ec32434",
+        "android_client_info": {
+          "package_name": "com.saraswatieduhub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:6cb641b705a49ae7c32434",
+        "android_client_info": {
+          "package_name": "com.scholarsschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:c5e6b5958bb64feac32434",
+        "android_client_info": {
+          "package_name": "com.shalom"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:f76aecc75e030fd3c32434",
+        "android_client_info": {
+          "package_name": "com.shardaschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:0f56e7da86ea0c93c32434",
+        "android_client_info": {
+          "package_name": "com.shekhawatischool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:c65bf371aab8a113c32434",
+        "android_client_info": {
+          "package_name": "com.shishuniketan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:114fd179c773e420c32434",
+        "android_client_info": {
+          "package_name": "com.smvm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:512f781b888b8378",
+        "android_client_info": {
+          "package_name": "com.stepbystepschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:537e3796eec2f892c32434",
+        "android_client_info": {
+          "package_name": "com.sunriseacademy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:fd04f3836c2adbdac32434",
+        "android_client_info": {
+          "package_name": "com.svmschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:93ed705042391bd7c32434",
+        "android_client_info": {
+          "package_name": "com.tagorejobner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:f691325a613fdec4c32434",
+        "android_client_info": {
+          "package_name": "com.ultravisionacademy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:87543cfe5860d2c2",
+        "android_client_info": {
+          "package_name": "com.vidyagramschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:893732b942c4e590c32434",
+        "android_client_info": {
+          "package_name": "com.vvmschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:4062bba1fc99133e",
+        "android_client_info": {
+          "package_name": "com.winnersacademy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188841602013:android:725d31064577db1bc32434",
+        "android_client_info": {
+          "package_name": "com.wisdompublicschool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrRUKuHu8AtXp8v-g9B9NM_anSsCvABCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "188841602013-5fo2al3edkt53stc01oc1vpof9959f7o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "188841602013-0hrtbre66mf0lmqvqttp6phj0gsrbkcj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.direct2school"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
